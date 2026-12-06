@@ -5,17 +5,20 @@ QUÉ HAY AQUÍ
 ------------
 index.html            Página principal (presentación, alcance, número actual,
                       equipo, normas, ética, licencia y formulario de contacto)
+editorial.html        Editorial del número, por la Directora de Carrera
 articulo-01.html a    Una página por artículo, con resumen, palabras clave,
-articulo-08.html      cómo citar y botón de descarga del PDF
+articulo-09.html      cómo citar y botón de descarga del PDF
 css/estilos.css       Los estilos del sitio (colores y tipografías de la marca)
 img/                  Carpeta para logos y portada (ahora vacía)
 pdf/                  Carpeta para los PDF (ahora vacía)
 
 ANTES DE SUBIR: COMPLETAR
 -------------------------
-1. Quedan solo tres datos entre corchetes en index.html: el correo
-   editorial (aparece dos veces), la fecha de cierre de la
-   convocatoria del N.º 2 y el comité científico externo.
+1. Queda un solo dato entre corchetes en index.html: la fecha de
+   cierre de la convocatoria del N.º 2.
+   Contenido al día del PDF final (114 páginas, editorial + nueve
+   trabajos), con el equipo editor, el comité científico y el comité
+   externo de evaluación completos.
    IMPORTANTE: las citas "Cómo citar" de cada artículo usan la
    dirección https://revistapsicologia.github.io/... — eso requiere
    renombrar el repositorio a Revistapsicologia.github.io.
